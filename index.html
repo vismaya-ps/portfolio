@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vismaya P S | Portfolio</title>
+
+<style>
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+  background: #000000;
+  color: #eaeaea;
+  overflow-x: hidden;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 14px 0;
+  background: rgba(0, 0, 0, 0.9);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  z-index: 1000;
+  border-bottom: 1px solid #111;
+}
+
+nav a {
+  color: #9ca3af;
+  text-decoration: none;
+  margin: 0 18px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #a855f7;
+  text-shadow: 0 0 10px #a855f7;
+}
+
+/* ===== HERO ===== */
+header {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 18px;
+  background: #000000;
+}
+
+/* ===== PROFILE IMAGE (NO HOVER / NO ANIMATION) ===== */
+.profile-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #a855f7;
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.5);
+}
+
+/* ===== NAME ===== */
+header h1 {
+  font-size: 3rem;
+  background: linear-gradient(90deg, #a855f7, #3b82f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #9ca3af;
+}
+
+/* ===== SECTIONS ===== */
+section {
+  max-width: 1100px;
+  margin: 110px auto;
+  padding: 0 20px;
+}
+
+section h2 {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-bottom: 40px;
+  color: #a855f7;
+}
+
+/* ===== ABOUT ===== */
+.about-box {
+  background: #0a0a0a;
+  border-radius: 20px;
+  padding: 35px;
+  line-height: 1.9;
+  font-size: 1.05rem;
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.2);
+  border: 1px solid #1a1a1a;
+}
+
+/* ===== SKILLS ===== */
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.skill {
+  padding: 22px;
+  text-align: center;
+  background: #0a0a0a;
+  border-radius: 15px;
+  transition: 0.3s;
+  border: 1px solid #1a1a1a;
+}
+
+.skill:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px #a855f7;
+  color: #a855f7;
+}
+
+/* ===== CERTIFICATIONS ===== */
+.cert-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+}
+
+.cert-list li a {
+  display: block;
+  padding: 20px;
+  background: #0a0a0a;
+  border-radius: 16px;
+  text-decoration: none;
+  color: #eaeaea;
+  transition: 0.3s;
+  border: 1px solid #1a1a1a;
+}
+
+.cert-list li a:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 30px #a855f7;
+  color: #a855f7;
+}
+
+/* ===== CONTACT ===== */
+.contact {
+  text-align: center;
+}
+
+.contact a {
+  display: inline-block;
+  margin: 10px;
+  padding: 16px 40px;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #a855f7, #3b82f6);
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 0 25px rgba(168, 85, 247, 0.7);
+  transition: 0.3s;
+}
+
+.contact a:hover {
+  transform: translateY(-4px);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 45px 10px;
+  color: #777;
+  border-top: 1px solid #111;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  header h1 { font-size: 2.2rem; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#certifications">Certifications</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <img src="profile.jpeg" alt="Vismaya P S" class="profile-img">
+  <h1>Vismaya P S</h1>
+  <p>B.Tech CSE (Cyber Security)</p>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="about-box">
+    <p>
+      I am a dedicated B.Tech Computer Science Engineering student specializing in
+      <strong>Cyber Security</strong>, with a strong interest in protecting digital
+      systems and building secure applications.
+    </p>
+    <p>
+      My academic journey has helped me develop a solid foundation in programming,
+      networking concepts, and security fundamentals. I enjoy learning about
+      ethical hacking, cloud security, and system hardening techniques.
+    </p>
+    <p>
+      I actively participate in technical programs, certifications, and innovation
+      initiatives such as YIP, which have enhanced my problem-solving skills and
+      practical understanding of real-world security challenges.
+    </p>
+    <p>
+      As an aspiring engineer, my goal is to contribute to creating safe, reliable,
+      and future-ready digital solutions while continuously improving my technical
+      expertise.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill">C / C++</div>
+    <div class="skill">Python</div>
+    <div class="skill">HTML & CSS</div>
+    <div class="skill">Shell Scripting</div>
+    <div class="skill">Cyber Security Basics</div>
+  </div>
+</section>
+
+<section id="certifications">
+  <h2>Certifications</h2>
+  <ul class="cert-list">
+    <li><a href="aws_academy.pdf" target="_blank">AWS Academy Certification</a></li>
+    <li><a href="technovalley.pdf" target="_blank">Technovalley Certification</a></li>
+    <li><a href="ims_cloud_security.pdf" target="_blank">IMS Cloud Security</a></li>
+    <li><a href="digital_101.pdf" target="_blank">Digital 101 – 30 Hours</a></li>
+    <li><a href="yip_idea.pdf" target="_blank">YIP Idea</a></li>
+    <li><a href="yip.pdf" target="_blank">YIP Certificate</a></li>
+  </ul>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <a href="mailto:sk7940468@gmail.com">Email Me</a>
+  <a href="tel:+919400743171">Call: 9400743171</a>
+  <a href="https://www.linkedin.com/in/vismaya-p-s-214005339" target="_blank">
+    LinkedIn Profile
+  </a>
+</section>
+
+<footer>
+  © 2026 Vismaya P S | Cyber Security Portfolio
+</footer>
+
+</body>
+</html>
